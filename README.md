@@ -63,14 +63,3 @@
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=Entrywayz&theme=tokyonight&hide_border=true&background=0d1117&stroke=7aa2f7&ring=bb9af7&fire=e0af68&currStreakLabel=7aa2f7" height="165" alt="GitHub Streak" />
 </div>
-
----
-
-### 🤝 Connect & Collaboration
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Entrywayz-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Entrywayz)
-[![Discussions](https://img.shields.io/badge/GitHub-Discussions-0969DA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Entrywayz?tab=discussions)
-
-</div>
