@@ -5,7 +5,7 @@
 
 <!-- Dynamic Typing SVG -->
 <a href="https://github.com/Entrywayz">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=61AFEF&center=true&vCenter=true&width=560&lines=Full-Stack+Engineer;Backend-Focused+%7C+Async+Architectures;FastAPI+%E2%80%A2+SQLAlchemy+%E2%80%A2+Next.js;Docker+%E2%80%A2+Nginx+%E2%80%A2+Linux" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=61AFEF&center=true&vCenter=true&width=560&lines=Full-Stack+Engineer;Backend-Focused+%7C+Async+Architectures;FastAPI+%E2%80%A2+SQLAlchemy+%E2%80%A2+Next.js+%E2%80%A2+Golang;Docker+%E2%80%A2+Nginx+%E2%80%A2+Linux" alt="Typing SVG" />
 </a>
 
 <p align="center">
