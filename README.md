@@ -37,7 +37,7 @@
 
 #### Backend & Core Engines
 <a href="#">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,redis,prisma,nodejs,nestjs&theme=dark" alt="Backend Stack" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,redis,prisma,nodejs,nestjs,golang&theme=dark" alt="Backend Stack" />
 </a>
 
 <br/>
